@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+  font-family: "Oswald", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --basic-green: #68b738;
+  --basic-grey: #f2f2f2;
+  --special-grey-2: #ebebeb;
+  --special-grey: #cdcdcd;
+  --special-dark-grey: #444;
+  --special-dark-grey-2: #222;
+  --status-error: #ff8282;
+  --basic-green-2: #5eaa2f;
+}
+
+header {
+  padding: 53px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;   
+  align-items: center;
+}
+
+.logo {
+  height: 59px; 
+  width: 202px;
+}
+
+.nav {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav li a {
+  position: relative;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 20px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.nav li a:hover::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: #ffffff;
+}
